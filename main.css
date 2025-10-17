@@ -81,8 +81,8 @@
 }
 
 .btn2 {
-    background-color: white;
-    border-color:transparent;
+    background-color:transparent;
+    border-color:blue;
     border-radius: 3px;
     color: blue;
 }
