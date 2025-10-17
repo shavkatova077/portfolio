@@ -5,11 +5,42 @@
 
 
 .header {
-    border: 1px solid red;
+    /* border: 1px solid red; */
+    background-color: black;
 }
-.container ul {
+.logo {
+   color:aqua;
+   font-size: 20px;
+}
+
+.container1 {
     display: flex;
+    justify-content: space-between;
+    margin: 5px;
+    align-items: center;
+
+}
+.container1 ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 3px;
 }
 .container1 ul li {
-    border: 1px solid blue;
+    /* border: 1px solid blue; */
+    display: flex;
+    text-decoration: none;
+    margin: 10px;
 } 
+
+
+.container1 ul li a {
+    text-decoration:none;
+    color: white;
+   
+
+}
+
+.box img {
+    max-width: 300px;
+    width: 100%;
+}
