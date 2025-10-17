@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    background-color: black;
 }
 
 
@@ -11,6 +12,7 @@
 .logo {
    color:aqua;
    font-size: 20px;
+   font-family: sans-serif;
 }
 
 .container1 {
@@ -39,8 +41,27 @@
    
 
 }
-
+.box {
+    text-align: center;
+    margin-top: 20px;
+}
 .box img {
     max-width: 300px;
     width: 100%;
+    
+}
+ .h1 span {
+    color: aqua;
+ }
+.h1 {
+    color:white ;
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.about {
+    color: aliceblue;
+    text-align: center;
+    margin-top: 8px;
 }
