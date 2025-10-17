@@ -41,6 +41,7 @@
    
 
 }
+
 .box {
     text-align: center;
     margin-top: 20px;
@@ -84,12 +85,23 @@
     background-color:transparent;
     border-color:blue;
     border-radius: 3px;
-    color: blue;
-}
+    color: blue;}
 
 .socials {
     display: flex;
     justify-content:center;
     margin-top: 1rem;
     color: white;
+}
+ 
+.h1-2 {
+  color: orangered;
+  text-align: center;
+}
+  
+.ul2 {
+    color: orangered;
+    display: flex;
+    justify-content: space-between;
+    
 }
