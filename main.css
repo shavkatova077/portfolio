@@ -65,3 +65,24 @@
     text-align: center;
     margin-top: 8px;
 }
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 6px;
+}
+
+.btn1 {
+    background-color: blue;
+    border-color: transparent;
+    border-radius: 3px;
+    color: white;
+}
+
+.btn2 {
+    background-color: white;
+    border-color:transparent;
+    border-radius: 3px;
+    color: blue;
+}
