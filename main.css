@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.header {
+    border: 1px solid red;
+}
+.container ul {
+    display: flex;
+}
+.container1 ul li {
+    border: 1px solid blue;
+} 
